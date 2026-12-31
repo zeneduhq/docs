@@ -4347,7 +4347,7 @@
       "get": {
         "operationId": "downloadFile",
         "summary": "Download file",
-        "description": "Downloads a file attached to a message.",
+        "description": "Downloads a file attached to a message. A message deleted in the chat no longer serves its file: the request returns 404.",
         "tags": [
           "Files"
         ],
@@ -4404,7 +4404,7 @@
             }
           },
           "404": {
-            "description": "Message not found in this bot or file not found",
+            "description": "Message not found in this bot, message deleted, or file not found",
             "content": {
               "application/json": {
                 "schema": {
